@@ -1,4 +1,4 @@
-# Using your GitHub username profile
+## Using username.github.io
 
 If you want to site to be available at `https://<username>.github.io`:
 
@@ -12,7 +12,7 @@ url: "https://username.github.io"
 
 Now, after under Settings -> Pages choose `gh-pages` as the branch from which the site is deployed
 
-# Using a custom domain
+## Using a custom domain
 
 If you want to site to be available at `https://customdomain.com`:
 
