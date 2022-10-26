@@ -1,5 +1,3 @@
-## Publishing your site
-
 __If you want to site to be available at `https://<username>.github.io`:__
 
 1. While forking (i.e. after you have clicked "Use this template"), name the repository as "username.github.io"
